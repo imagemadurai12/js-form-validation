@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form validation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <form>
+            <!-- fullname -->
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" id="userName" onkeyup="uNameVal()">
+                <span id="name-error"></span>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="input-group">
+                <label>Phone No </label>
+                <input type="tel" placeholder="123 456 7890" id="phnNumber" onkeyup="phnVal()">   
+                <span id="phone-error"></span>
+            </div>
+            
+            <!-- Email -->
+            <div class="input-group">
+                <label>Email Id</label>
+                <input type="email" placeholder="Enter Email" id="userEmail" onkeyup="emailVal()">
+                <span id="email-error"></span>
+            </div>
+            
+            <!-- Message -->
+            <div class="input-group">
+                <label>Your Message</label>
+                <textarea rows="5" placeholder="Enter your message" id="userMsg" onkeyup="msgVal()"></textarea>
+                <span id="message-error"> </span>
+            </div>
+
+            
+            <!-- Submit button -->
+            <button type="button" onclick="submitVal()">Submit</button>
+            <div id="submit-message"></div>
+        </form>
+    </div>
+
+
+   
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
